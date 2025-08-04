@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adona Cafe & Restaurant</title>
+      <link rel="icon" type="image/png" href="‪C:\Users\Dell\Desktop\kjl\photo_2025-08-04_11-59-23.png">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: url('goon.png') no-repeat center fixed;
+            background-size: cover;
+            color: #333;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 50px;
+            background: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        header img {
+            height: 60px;
+        }
+        header h1 {
+            font-size: 28px;
+            color: #e63946;
+            margin-left: 15px;
+        }
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+        .menu-section {
+            text-align: center;
+            margin: 40px 20px;
+        }
+        .tab-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .tab-buttons button {
+            background: #e63946;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            position: relative;
+        }
+        .tab-buttons button.active::before {
+            content: "";
+            position: absolute;
+            top: -6px;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: gold;
+            border-radius: 2px;
+        }
+        .tab-content {
+            display: none;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .tab-content.active {
+            display: block;
+        }
+        .about-us, .comments {
+            background: rgba(255, 255, 255, 0.95);
+            margin: 40px 20px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.9);
+        }
+        footer a {
+            margin: 0 10px;
+            color: #e63946;
+            font-size: 20px;
+            text-decoration: none;
+			
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div style="display:flex; align-items:center;">
+			  <link rel="icon" href="favicon.ico" type="image/goon.png">
+            <img src="goon.png" alt="logo">
+            <h1>Adona Cafe & Restaurant</h1>
+        </div>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#about">About Us</a>
+            <a href="#comments">Comments</a>
+        </nav>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <h2>Our Menu</h2>
+        <div class="tab-buttons">
+            <button class="active" data-target="burger">🍔 Burgers</button>
+            <button data-target="pizza">🍕 Pizza</button>
+            <button data-target="salad">🥗 Salad</button>
+            <button data-target="fish">🐟 Fish</button>
+            <button data-target="softdrink">🥤 Soft Drinks</button>
+            <button data-target="juice">🍹 Juice</button>
+            <button data-target="cake">🍰 Cake</button>
+            <button data-target="hotdrink">☕ Hot Drinks</button>
+            <button data-target="breakfast">🍳 Breakfast</button>
+            <button data-target="lunch">🥘 Lunch</button>
+            <button data-target="Extras">➕Extras</button>
+			<button data-target="spaghetti">🍝spaghetti</button>
+        </div>
+        <div id="burger" class="tab-content active">	<p style="font-size:18px; margin:5px;"><H3 Style="font-family: 'Playfair Display', serif; font-size: 24px; color:#5C4033;">Burgers🍔</H3>
+	<P>አዶና እስፔሻል በርገር ......................................................................400.00 </p>
+	<p style="font-size:18px; margin:5px;">ኖርማል በርገር .......................................................................350.00 </p>
+	<p style="font-size:18px; margin:5px;">ቺዝ በርገር .............................................................................350.00 </p>
+	<p style="font-size:18px; margin:5px;">ደብል በርገር ........................................................................380.00 </p>
+	<p style="font-size:18px; margin:5px;">ቬጂ በርገር ...........................................................................250.00 </p>
+	<p style="font-size:18px; margin:5px;">ቱና በርገር ...........................................................................300.00 </p>
+	<p style="font-size:18px; margin:5px;">ቺክን በርገር .......................................................................300.00 </p>
+	<p style="font-size:18px; margin:5px;">ክለብ ሳንዱች .....................................................................380.00 </p>
+	<p style="font-size:18px; margin:5px;">እንቁላል ሳንዱች................................................................200.00 </p>
+	<p style="font-size:18px; margin:5px;">ቱና ክለብ ሳንዱች...............................................................350.00 </p>
+	<p style="font-size:18px; margin:5px;"> ቺክን ክለብ ሳንዱች..........................................................350.00 </p>
+	<p style="font-size:18px; margin:5px;">እስፔሻል ኦምሌት...............................................................150.00 </p>
+	<p style="font-size:18px; margin:5px;">ኖርማል ኦምሌት................................................................230.00 </p>
+	<p style="font-size:18px; margin:5px;">ችፕስ ....................................................................................200.00 </p></div>
+        <div id="pizza" class="tab-content">    <p style="font-size:18px; margin:5px;"><H3 Style="font-family: 'Playfair Display', serif; font-size: 24px; color:#5C4033;">Pizzas🍕 </H3>
+	<p>እስፔሻል ፒዛ.......................................................................600.00 </p>
+	<p style="font-size:18px; margin:5px;">ቺክን ፒዛ......................................................................500.00</p>
+    <p style="font-size:18px; margin:5px;">ቢፍ ፒዛ.......................................................................500.00</p>
+    <p style="font-size:18px; margin:5px;">ቱና ፒዛ.......................................................................550.00</p>
+	<p style="font-size:18px; margin:5px;">ፎርዚዝ ፒዛ................................................................360.00</p>
+    <p style="font-size:18px; margin:5px;">ካላዜኒ ፒዛ..................................................................340.00</p>
+    <p style="font-size:18px; margin:5px;">ማርጋሬታ ፒዛ............................................................460.00</p>
+	<p style="font-size:18px; margin:5px;">ቱና ፈስቲንግ.............................................................350.00 </p>
+    <p style="font-size:18px; margin:5px;">ቬጂቴብል ፒዛ............................................................450.00</p>
+    <p style="font-size:18px; margin:5px;">ሃፍሃፍ ፒዛ.................................................................600.00</p></div>
+        <div id="salad" class="tab-content"><p style="font-size:18px; margin:5px;"><H3 Style="font-family: 'Playfair Display', serif; font-size: 24px; color:#5C4033;">Salads🥗</H3>
+	<p>ኖርማል ሳላድ .......................................................................250.00 </p>
+	<p style="font-size:18px; margin:5px;">እስፔሻል ሳላድ............................................................300.00 </p>
+	<p style="font-size:18px; margin:5px;">ቺክን ሳላድ..................................................................300.00 </p>
+	<p style="font-size:18px; margin:5px;">ቱና ሳላድ.....................................................................300.00 </p>
+	</div></div>
+        <div id="fish" class="tab-content"><p style="font-size:18px; margin:5px;"><H3 Style="font-family: 'Playfair Display', serif; font-size: 24px; color:#5C4033;">Fishes🐟 </H3>
+	<p>እስፔሻል አሳ ጥበስ ..........................................................1000.00 </p>
+	<p style="font-size:18px; margin:5px;">ዓሳ ኮንቦ ......................................................................1200.00 </p>
+	<p style="font-size:18px; margin:5px;">ዓሳ ለብለብ ..............................................................400.00 </p>
+	<p style="font-size:18px; margin:5px;">ዓሳ ጉላሽ .................................................................550.00 </p>
+	<p style="font-size:18px; margin:5px;">ዓሳ ዱለት.................................................................400.00 </p>
+	<p style="font-size:18px; margin:5px;">የዓሳ ሽክላ ጥብስ ..................................................700.00 </p>
+	<p style="font-size:18px; margin:5px;">ኮተሌት ..................................................................600.00 </p>
+	<p style="font-size:18px; margin:5px;">እስቴሻል አሳ ኮተሌት...........................................800.00 </p>
+	<p style="font-size:18px; margin:5px;"> ዓሳ ጥብስ .............................................................700.00 </p>
+	<p style="font-size:18px; margin:5px;"> ግማሽ ኪሎ ዓሳ ጥብስ..........................................500.00 </p>
+	<p style="font-size:18px; margin:5px;"> ዓሳ በርገር .............................................................400.00 </p>
+	<p style="font-size:18px; margin:5px;">ግማሽ ዓሳ በፖስታ ...............................................600.00 </p>
+	<p style="font-size:18px; margin:5px;">ግማሽ ዓሳ በሩዝ  .................................................600.00 </p>
+	<p style="font-size:18px; margin:5px;"> ግማሽ ዓሳ በሽሮ ............................................... 600.00</p>
+	<p style="font-size:18px; margin:5px;"> ግማሽ ዓሳ በሰላጣ ..............................................600.00 </p>
+	<p style="font-size:18px; margin:5px;"> በየአይነት በዓሳ.................................................450.00</div>
+        <div id="softdrink" class="tab-content"><p style="font-size:18px; margin:5px;"><H3 Style="font-family: 'Playfair Display', serif; font-size: 24px; color:#5C4033;">SoftDrinks🥤</H3>
+	<p>አምቦ ውሃ  ...................................................................................50.00 </p>
+	<p style="font-size:18px; margin:5px;"> 1 ሊትር ውሃ ....................................................................45.00 </p>
+	<p style="font-size:18px; margin:5px;"> 1/2 ሊትር ውሃ ..............................................................35.00 </p>
+	<p style="font-size:18px; margin:5px;"> ኖቪዳ..............................................................................70.00 </p>
+	<p style="font-size:18px; margin:5px;"> ኮካ ኮላ ............................................................................60.00 </p>
+	<p style="font-size:18px; margin:5px;">ፔፕሲ  ............................................................................60.00 </p>
+	<p style="font-size:18px; margin:5px;">7 አፕ  .............................................................................60.00 </p>
+<p style="font-size:18px; margin:5px;"> ፋንታ ኦሬንጅ .............................................................60.00 </p>
+<p style="font-size:18px; margin:5px;">ፋንታ እናናስ  ...............................................................60.00 </p>
+<p style="font-size:18px; margin:5px;"> እስፕራይት ..................................................................60.00 </p>
+<p style="font-size:18px; margin:5px;">ምሪንዳ ...........................................................................60.00 </p></div>
+        <div id="juice" class="tab-content"><p style="font-size:18px; margin:5px;"><H3 Style="font-family: 'Playfair Display', serif; font-size: 24px; color:#5C4033;">Juices🍹</H3>
+	<p>አቦካዶ ...................................................................180.00</p>
+	<p style="font-size:18px; margin:5px;">ማንጐ ............................................................180.00 </p>
+	<p style="font-size:18px; margin:5px;">ፓፓዬ ...........................................................180.00 </p>
+	<p style="font-size:18px; margin:5px;">እስፕሪስ .......................................................180.00 </p>
+	<p style="font-size:18px; margin:5px;">እስፔሻል ጁስ ...............................................210.00 </p>
+	<p style="font-size:18px; margin:5px;">አናናስ ጁስ....................................................180.00 </p>
+	<p style="font-size:18px; margin:5px;">ስሚዝ ጁስ...................................................180.00 </p>
+	<p style="font-size:18px; margin:5px;">ሚክስድ ጁስ...............................................180.00 </p>
+	<p style="font-size:18px; margin:5px;">ማንጐ ( በክሬም) .......................................180.00 </p>
+	<p style="font-size:18px; margin:5px;">ሞካ ጁስ........................................................130.00 </p>
+	<p style="font-size:18px; margin:5px;">እስፔሻል ፍሩት ፓንች..............................400.00 </p>
+	<p style="font-size:18px; margin:5px;">ኖርማል ፍሩት ፓንች................................200.00 </p>
+	<p style="font-size:18px; margin:5px;">ሃፎ ፍሩት ፓንች........................................300.00 </p>
+	<p style="font-size:18px; margin:5px;">ኖርማል ሚልክ ሼክ....................................190.00 </p>
+	<p style="font-size:18px; margin:5px;">ቸኮሌት ሚልክ ሼክ ...................................190.00 </p>
+	<p style="font-size:18px; margin:5px;">ኖርማል እስትሮቤሪ ...................................190.00 </p>
+	<p style="font-size:18px; margin:5px;">እስፔሻል እስትሮቤሪ....................................200.00 </p>
+	<p style="font-size:18px; margin:5px;">ኢነርጂ ጁስ ...................................................180.00 </p>
+	<p style="font-size:18px; margin:5px;">ሃባብ ጁስ.........................................................180.00 </p>
+	<p style="font-size:18px; margin:5px;">ተልባ ጁስ .....................................................180.00 </p>
+	<p style="font-size:18px; margin:5px;">ተልባ እስፔሻል ጁስ.....................................230.00 </p>
+	<p style="font-size:18px; margin:5px;">ማንጎ በወተት...............................................210.00 </p></div>
+        <div id="cake" class="tab-content"><p style="font-size:18px; margin:5px;"> <H3 Style="font-family: 'Playfair Display', serif; font-size: 24px; color:#5C4033;">Cakes🍰 </H3>
+<p>ብላክ ፎረስት.......................................................................100.00 </p>
+<p style="font-size:18px; margin:5px;"> ዋይት ፎረስት ........................................................100.00 </p>
+<p style="font-size:18px; margin:5px;">ካራሜል ..................................................................100.00</p>
+<p style="font-size:18px; margin:5px;"> እስትሮቤሪ ............................................................100.00 </p>
+<p style="font-size:18px; margin:5px;"> ቸኮሌት..................................................................100.00 </p>
+<p style="font-size:18px; margin:5px;">ደብል ቸኮሌት  ....................................................100.00 </p>
+<p style="font-size:18px; margin:5px;"> ሚሊፎኒ ...............................................................100.00 </p>
+<p style="font-size:18px; margin:5px;">ተቆራጭ  ..............................................................70.00 </p>
+<p style="font-size:18px; margin:5px;">አይስክሬም  ......................................................150.00 </p>
+<p style="font-size:18px; margin:5px;">ደብል አይስክሬም  .............................................300.00 </p>
+<p style="font-size:18px; margin:5px;"> ቶርታ ኬክ 1 ኪሎ .............................................850.00 </p>
+<p style="font-size:18px; margin:5px;">ቶርታ ኬክ 2 ኪሎ .............................................1700.00 </p></div>
+        <div id="hotdrink" class="tab-content"><p style="font-size:18px; margin:5px;"> <H3 Style="font-family: 'Playfair Display', serif; font-size: 24px; color:#5C4033;">HotDrinks☕</H3>
+<p>አደና እስፔሻል ሻይ.......................................................................120.00 </p>
+<p style="font-size:18px; margin:5px;"> ሻይ........................................................................................40.00 </p>
+<p style="font-size:18px; margin:5px;"> ሻይ በሎሚ ........................................................................50.00 </p>
+<p style="font-size:18px; margin:5px;"> ማኪያቶ ............................................................................70.00 </p>
+<p style="font-size:18px; margin:5px;">ካቾችኖ ............................................................................90.00</p>
+<p style="font-size:18px; margin:5px;">እስፖሪስ  ..........................................................................60.00 </p>
+<p style="font-size:18px; margin:5px;"> ቡና .................................................................................60.00 </p>
+<p style="font-size:18px; margin:5px;">ወተት  .............................................................................80.00 </p>
+<p style="font-size:18px; margin:5px;">ለውዝ  ...............................................................................80.00 </p>
+<p style="font-size:18px; margin:5px;">ዝንጅብል ሻይ  ............................................................40.00 </p>
+<p style="font-size:18px; margin:5px;">የጀበና ቡና  ..................................................................25.00 </p>
+<p style="font-size:18px; margin:5px;">እስፔሻል ቀሽር  ..........................................................90.00 </p>
+<p style="font-size:18px; margin:5px;"> ወተት በለውዝ ...........................................................90.00 </p>
+<p style="font-size:18px; margin:5px;"> ወተት ቀሽር ..............................................................90.00 </p>
+<p style="font-size:18px; margin:5px;"> ግሪን ቲ .......................................................................60.00 </p>
+<p style="font-size:18px; margin:5px;"> የፃም ማኪያቶ...............................................................90.00 </p></div>
+        <div id="breakfast" class="tab-content"><p style="font-size:18px; margin:5px;">
+	<H3 Style="font-family: 'Playfair Display', serif; font-size: 24px; color:#5C4033;">Breakfasts🍳</H3>
+	<p>ኖርማል ፉል.............................................................160.00</p>
+    <p style="font-size:18px; margin:5px;">እስፔሻል ፉል..................................................200.00</p>
+    <p style="font-size:18px; margin:5px;">ፉል በኣቮካዶ...................................................200.00</p>
+	<p style="font-size:18px; margin:5px;">እስፔሻል ፉል በኣቮካዶ.................................230.00</p>
+    <p style="font-size:18px; margin:5px;">እንቁላል በስጋ................................................220.00 </p>
+    <p style="font-size:18px; margin:5px;">ቋንጣ ፍርፍር..................................................330.00</p>
+	<p style="font-size:18px; margin:5px;">ስጋ ፍርፍር....................................................300.00 </p>
+    <p style="font-size:18px; margin:5px;">እንቁላል ፍርፍር...........................................200.00</p>
+    <p style="font-size:18px; margin:5px;">እንቁላል ስልስ.............................................200.00</p>
+	<p style="font-size:18px; margin:5px;">ቲማቲም ስልስ............................................180.00</p>
+    <p style="font-size:18px; margin:5px;">የፆም ፍርፋር...............................................220.00</p>
+    <p style="font-size:18px; margin:5px;">ፍርፍር በቅቤ..............................................250.00</p>
+	<p style="font-size:18px; margin:5px;">ዱለት.............................................................300.00</p>
+    <p style="font-size:18px; margin:5px;">እስፔሻል ኦምሌት.......................................230.00</p>
+    <p style="font-size:18px; margin:5px;">ኖርማል ኦምሌት........................................150.00</p>
+	<p style="font-size:18px; margin:5px;">ሳንቡሳ........................................................100.00</p>
+    <p style="font-size:18px; margin:5px;">ችፕስ በሳንቡሳ...........................................250.00 </p>
+    <p style="font-size:18px; margin:5px;">ኖርማል ፈጢራ...........................................200.00 </p>
+	<p style="font-size:18px; margin:5px;">እስፔሻል ፈጢራ...........................................230.00</p>
+    <p style="font-size:18px; margin:5px;">ጨጨብሳ ኖርማል........................................200.00 </p>
+    <p style="font-size:18px; margin:5px;">እስፔሻል ጨጨብሳ......................................240.00 </p>
+	<p style="font-size:18px; margin:5px;">ጨጨብሳ በጤፍ..........................................150.00</p>
+    <p style="font-size:18px; margin:5px;">እስፔሻል ጨጨብሳ በጤፍ.........................170.00</p></div>
+        <div id="lunch" class="tab-content"><H3 Style="font-family: 'Playfair Display', serif; font-size: 24px; color:#5C4033;">Lunchs🥘 </H3>
+	<p style="font-size:18px; margin:5px;">የበግ ጥብስ .......................................................................490.00 </p>
+	<p style="font-size:18px; margin:5px;">አዶና ግማሽ ፍርፍር ....................................................400.00 </p>
+	<p style="font-size:18px; margin:5px;">እስፔሻል አዶና ፍርፍር .............................................550.00 </p>
+	<p style="font-size:18px; margin:5px;">ጥብስ  ፍርፍር.............................................................300.00 </p>
+	<p style="font-size:18px; margin:5px;">ተጋቢኖ .......................................................................230.00 </p>
+	<p style="font-size:18px; margin:5px;">ተጋቢኖ በቅቤ ............................................................250.00 </p>
+	<p style="font-size:18px; margin:5px;">ሽሮ ፈሰስ ....................................................................230.00 </p>
+	<p style="font-size:18px; margin:5px;">የበሰለ አትክልት ........................................................230.00 </p>
+	<p style="font-size:18px; margin:5px;">በየአይነት .................................................................300.00 </p>
+	<p style="font-size:18px; margin:5px;">ቦዘና ሽሮ ..................................................................300.00 </p>
+	<p style="font-size:18px; margin:5px;">ኮንቦ ...........................................................................400.00 </p>
+	<p style="font-size:18px; margin:5px;">ክትፎ ፍርፍር...........................................................350.00 </p>
+	<p style="font-size:18px; margin:5px;">የፆም አገልግል..........................................................350.00 </p>
+  </div>
+	<div id="Extras" class="tab-content"><H3 Style="font-family: 'Playfair Display', serif; font-size: 24px; color:#5C4033;"> Extras➕</H3>
+	<p style="font-size:18px; margin:5px;"> ተጨማሪ ቺዝ.......................................................................50.00 </p>
+    <p style="font-size:18px; margin:5px;">ተጨማሪ ቱና........................................................................50.00 </p>
+    <p style="font-size:18px; margin:5px;">ተጨማሪ ማር.......................................................................15.00 </p>
+	<p style="font-size:18px; margin:5px;">ተጨማሪ እንቁላል .............................................................15.00 </p>
+	<p style="font-size:18px; margin:5px;">የፒዛ እና የበርገር ቦክስ .....................................................50.00 </p>
+	<p style="font-size:18px; margin:5px;">ተጨማሪ ማዮኒዝ...............................................................30.00 </p>
+	<p style="font-size:18px; margin:5px;">ፎይል...................................................................................40.00 </p> </div>
+	<div id="spaghetti" class="tab-content"><H3 Style="font-family: 'Playfair Display', serif; font-size: 24px; color:#5C4033;"> Spaghetti🍝</H3>
+	<p style="font-size:18px; margin:5px;">ፖስታ በቲማቲም ..............................................................250.00 </p>
+	<p style="font-size:18px; margin:5px;">ፖስታ በአትክልት ...........................................................280.00 </p>
+	<p style="font-size:18px; margin:5px;">ፖስታ በስጋ .......................................................................300.00 </p>
+	<p style="font-size:18px; margin:5px;">ፖስታ በቱና .......................................................................300.00 </p>
+	<p style="font-size:18px; margin:5px;">ፖስታ በእንቁላል .............................................................250.00 </p>
+	<p style="font-size:18px; margin:5px;">ሩዝ በቲማቲም .................................................................250.00 </p>
+	<p style="font-size:18px; margin:5px;">ሩዝ በአትክልት ..............................................................230.00 </p>
+	<p style="font-size:18px; margin:5px;">ሩዝ በስጋ .........................................................................300.00 </p>
+	<p style="font-size:18px; margin:5px;">ሩዝ በቱና.........................................................................300.00 </p></div>
+    </section>
+    <section id="about" class="about-us">
+        <h2>About Us</h2>
+        <p>For over 18 years, Adona Café & Restaurant has been proudly serving our community with delicious, freshly prepared meals made with love. What started as a small family café has grown into a beloved spot where friends and families gather to enjoy great food without breaking the bank.
+
+We believe that everyone deserves quality meals at budget-friendly prices, and that’s exactly what we’ve delivered for nearly two decades. From hearty breakfasts to mouthwatering pizzas, refreshing juices, and everything in between, our menu is crafted to satisfy every craving.
+
+At Adona, we value tradition, flavor, and warm hospitality. Whether you’re stopping by for a quick bite or celebrating a special occasion, we’re here to make every meal memorable. Thank you for trusting us for 18 wonderful years—we look forward to serving you for many more to come!
+
+</p>
+    </section>
+
+    <section id="comments" class="comments">
+        <h2>Leave a Comment</h2>
+        <textarea placeholder="Write your comment here..." style="width:100%;height:80px;border-radius:5px;padding:10px;"></textarea>
+        <button style="margin-top:10px;background:#e63946;color:white;padding:10px 20px;border:none;border-radius:5px;cursor:pointer;">Submit</button>
+    </section>
+
+    <footer>
+        <p>Contact us:📞+251921766851,+251911513739,+251912205274 (Bethel Bicha-Fok)</p>
+        <a href=https://www.facebook.com/share/19Zes7hqFH/>Facebook</a>
+        <a href=https://t.me/+7xj104TYMH1kMWRk>Telegram</a>
+		<a href=https://www.tiktok.com/@gebeyehukerga1>Tiktok</a>
+		
+    </footer>
+
+    <script>
+        const buttons = document.querySelectorAll('.tab-buttons button');
+        const contents = document.querySelectorAll('.tab-content');
+
+        buttons.forEach(button => {
+            button.addEventListener('click', () => {
+                buttons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                contents.forEach(content => {
+                    content.classList.remove('active');
+                    if(content.id === button.dataset.target){
+                        content.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
